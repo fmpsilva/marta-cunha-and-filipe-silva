@@ -1,39 +1,42 @@
-# Publicar uma apresentação em GitHub Pages
+# Publicar um PDF com GitHub Pages
 
-Este repositório mostra e disponibiliza o ficheiro `site/apresentacao.pdf` numa página web. Sempre que houver um push para `main`, o GitHub Actions publica a versão nova.
+O PDF está diretamente na raiz do repositório: `exemplo.pdf`.
 
-## Primeira publicação (uma única vez)
+Depois de ativares o GitHub Pages, qualquer PDF que coloques na raiz e envies com `git push` fica acessível online pelo respetivo nome de ficheiro.
+
+## Configuração inicial (uma única vez)
 
 1. Liga esta pasta ao repositório GitHub já criado:
 
    ```bash
    git remote add origin https://github.com/TEU-UTILIZADOR/TEU-REPOSITORIO.git
-   ```
-
-2. Envia a configuração:
-
-   ```bash
-   git add .
-   git commit -m "Configura publicação da apresentação"
    git push -u origin main
    ```
 
-3. No GitHub, abre **Settings → Pages** e, em **Build and deployment**, seleciona **GitHub Actions** como fonte. É só preciso fazer isto uma vez.
+2. No GitHub, abre **Settings → Pages** e escolhe:
 
-4. Acrescenta o PDF e publica-o. Quando a ação terminar, o endereço será:
+   - **Source:** Deploy from a branch
+   - **Branch:** `main`
+   - **Folder:** `/(root)`
+
+3. Guarda. O PDF de teste fica disponível em:
 
    ```text
-   https://TEU-UTILIZADOR.github.io/TEU-REPOSITORIO/
+   https://TEU-UTILIZADOR.github.io/TEU-REPOSITORIO/exemplo.pdf
    ```
 
-## No dia da apresentação
+## Atualizar no dia da apresentação
 
-Com o PDF final guardado no computador, a forma mais curta é:
+Substitui `exemplo.pdf` pelo teu PDF final (ou usa outro nome) e faz push:
 
 ```bash
-./scripts/publicar-pdf.sh /caminho/para/apresentacao-final.pdf
+git add exemplo.pdf
+git commit -m "Atualiza apresentação"
+git push
 ```
 
-O comando substitui o PDF, cria o commit e faz push. Espera que a ação **Publicar apresentação** fique verde no separador **Actions** do GitHub e abre o endereço da página. O visualizador permite apresentar diretamente no browser ou descarregar/abrir o PDF.
+Se usares, por exemplo, `apresentacao-final.pdf`, o link passa a ser:
 
-Em alternativa, substitui manualmente `site/apresentacao.pdf`, faz `git add`, `git commit` e `git push`.
+```text
+https://TEU-UTILIZADOR.github.io/TEU-REPOSITORIO/apresentacao-final.pdf
+```

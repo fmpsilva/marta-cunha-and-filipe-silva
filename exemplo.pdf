@@ -1,0 +1,70 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 611 >>
+stream
+q
+0.063 0.141 0.243 rg
+0 0 595 842 re f
+0.459 0.878 0.702 rg
+72 646 8 92 re f
+BT
+1 1 1 rg
+/F2 32 Tf
+1 0 0 1 102 700 Tm
+(PDF de teste) Tj
+0.78 0.83 0.91 rg
+/F1 16 Tf
+1 0 0 1 102 668 Tm
+(Publicado a partir da raiz do repositorio.) Tj
+1 1 1 rg
+/F2 19 Tf
+1 0 0 1 72 580 Tm
+(Funcionou!) Tj
+0.84 0.89 0.95 rg
+/F1 13 Tf
+1 0 0 1 72 545 Tm
+(Se consegues abrir este ficheiro atraves do GitHub Pages,) Tj
+1 0 0 1 72 521 Tm
+(o fluxo esta pronto: substituir o PDF, fazer commit e push.) Tj
+0.459 0.878 0.702 rg
+/F2 12 Tf
+1 0 0 1 72 78 Tm
+(exemplo.pdf) Tj
+0.78 0.83 0.91 rg
+/F1 10 Tf
+1 0 0 1 445 78 Tm
+(GitHub Pages) Tj
+ET
+Q
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1063
+%%EOF
